@@ -6,9 +6,11 @@ export const authCallback = async(req, res)=>{
         //check if user already exist
         const user = await User.findOne({clerkId: id})
         if(!user){
+            //signup
             await User.create({
                 clerkId : id,
-                fullName: `${firstName} ${lastName}`
+                fullName: `${firstName} ${lastName}`,
+                imageUrl
             })
         }
         res.status(200).json({success: true})
