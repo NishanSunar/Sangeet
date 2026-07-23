@@ -5,6 +5,7 @@ import { protectRoute, requireAdmin } from "../middleware/authMiddleware.js";
 
 const router = Router();
 
-router.get("/",protectRoute, requireAdmin, createSong)
+router.post("/songs",protectRoute, requireAdmin, createSong)
+router.delete("/")
 
 export default router
