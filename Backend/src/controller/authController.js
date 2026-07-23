@@ -1,4 +1,4 @@
-import { User } from "../models/userModel"
+import { User } from "../models/userModel.js"
 export const authCallback = async(req, res)=>{
     try{
         const {id, firstName, lastName, imageUrl} = req.body
