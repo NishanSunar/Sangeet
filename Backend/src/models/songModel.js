@@ -1,4 +1,4 @@
-import mongoose from 'mangoose'
+import mongoose from 'mongoose'
 
 
 const songSchema = new mongoose.Schema({

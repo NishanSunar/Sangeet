@@ -1,4 +1,6 @@
 import express from "express"
+import path from "path"
+import { fileURLToPath } from "url";
 import cors from 'cors'
 import dotenv from 'dotenv'
 import {clerkMiddleware} from  "@clerk/express"
@@ -11,6 +13,9 @@ import authRoute from "./routes/authRoute.js"
 import songRoute from "./routes/songRoute.js"
 import albumRoute from "./routes/albumRoute.js"
 import statRoute from "./routes/statRoute.js"
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
 
 dotenv.config()
